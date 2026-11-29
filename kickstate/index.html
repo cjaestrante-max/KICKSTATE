@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KICKSTATE | Find Your Next Pair.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a href="#home" class="logo"><span class="logo-box">KS.</span><b>KICKSTATE</b></a>
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#collection">Sneakers</a><a href="#brands">Brands</a>
+    <a href="#quiz">Quiz</a><a href="#compare">Compare</a><a href="#favorites">Favorites <span id="favCount" class="badge">0</span></a>
+  </nav>
+  <div class="nav-right">
+    <input id="searchInput" type="search" placeholder="Search sneakers..." aria-label="Search sneakers">
+    <button id="searchBtn" class="btn small">Search</button>
+    <button id="loginBtn" class="btn ghost small">Log in</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="eyebrow">Sneaker culture / Est. 2026</p>
+    <h1>KICK<span>STATE</span></h1>
+    <h2>FIND YOUR NEXT PAIR.</h2>
+    <p>Explore iconic kicks, compare models, save favorites and find the pair that fits your style.</p>
+    <div class="row"><a class="btn" href="#collection">Explore Collection</a><a class="btn ghost" href="#quiz">Take the Quiz</a></div>
+  </div>
+  <div class="hero-img"><div class="ring"></div><img id="heroImg" alt="Featured sneaker"><span class="stamp">JUST<br>STEP UP</span></div>
+</section>
+
+<section class="shortcuts">
+  <a href="#collection"><b>26 Sneakers</b><small>Browse the collection</small></a>
+  <a href="#brands"><b>Premium Brands</b><small>Shop by brand</small></a>
+  <a href="#" id="fastSearch"><b>Fast Search</b><small>Find a pair</small></a>
+  <a href="#favorites"><b>Save Favorites</b><small>Your top picks</small></a>
+  <a href="#quiz"><b>Take the Quiz</b><small>Find your style</small></a>
+  <a href="#compare"><b>Compare Shoes</b><small>Head to head</small></a>
+</section>
+
+<section class="block" id="featured"><div class="head"><h3>Featured Sneakers</h3></div><div class="grid" id="featuredGrid"></div></section>
+
+<section class="block" id="brands"><div class="head"><h3>Brands</h3><button class="btn ghost small" data-brand="All" id="brandAll">All brands</button></div>
+  <div class="brand-row" id="brandRow"></div></section>
+
+<section class="block" id="collection">
+  <div class="head"><h3>Sneaker Collection</h3><span id="resultCount" class="muted"></span></div>
+  <div class="filters" id="filters"></div>
+  <div class="row"><button class="btn ghost small" id="resetBtn">Reset filters</button><button class="btn small" id="viewAllBtn">View All</button></div>
+  <div class="grid" id="grid"></div>
+  <p id="empty" class="empty" hidden>No sneakers match your search. Try another name or reset the filters.</p>
+</section>
+
+<section class="block" id="favorites"><div class="head"><h3>Your Favorites</h3><button class="btn ghost small" id="clearFavs">Clear favorites</button></div>
+  <div class="grid" id="favGrid"></div><p id="favEmpty" class="empty">No favorites yet. Tap the heart on any sneaker to save it.</p></section>
+
+<section class="two">
+  <div class="block" id="quiz"><div class="head"><h3>Sneaker Quiz</h3><span id="quizStep" class="muted"></span></div><div id="quizBox"></div></div>
+  <div class="block" id="compare"><div class="head"><h3>Compare Sneakers</h3><button class="btn ghost small" id="clearCompare">Clear</button></div>
+    <div class="row"><select id="selA"></select><b class="vs">VS</b><select id="selB"></select></div>
+    <div class="row"><button class="btn small" id="compareBtn">Compare Now</button></div>
+    <div class="compare" id="compareOut"><p class="muted">Pick two sneakers above, or use "Compare" in a sneaker's details.</p></div></div>
+</section>
+</main>
+
+<footer><b>KICKSTATE</b> &middot; Find your next pair. &middot; Prices are demo prices, not real retail prices. &middot; Student project, Web Systems and Technologies 1.
+<a href="#top">Back to top</a></footer>
+
+<div class="modal" id="modal" hidden><div class="modal-box"><button class="close" id="closeModal" aria-label="Close">&times;</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
